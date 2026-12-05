@@ -1,5 +1,6 @@
 # Fase 5 - Evaluación Final POA
-Curso: Fundamentos de Programación (213022_2204) - UNAD
+Curso: Fundamentos de Programación 
+(213022) - UNAD
 
 Estudiante: Cristian Camilo Negrete Doria - Grupo 2204
 
