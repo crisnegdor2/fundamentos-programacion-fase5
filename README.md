@@ -2,7 +2,9 @@
 Curso: Fundamentos de Programación 
 (213022) - UNAD
 
-Estudiante: Cristian Camilo Negrete Doria - Grupo 2204
+Estudiante: Cristian Camilo Negrete Doria -
+
+Grupo 2204
 
 ## Problema 3: Gestión de inventario y reabastecimiento
 Programa en Python que determina la cantidad exacta a pedir de cada
